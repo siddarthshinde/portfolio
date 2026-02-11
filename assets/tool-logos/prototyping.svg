@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Prototyping logo mark">
+  <rect width="64" height="64" rx="16" fill="#4f5f67"/>
+  <path d="M32 12l13 7v15l-13 7-13-7V19z" fill="#d7e0de"/>
+  <path d="M32 22l13-7M32 22l-13-7M32 22v15" stroke="#4f5f67" stroke-width="2"/>
+  <path d="M20 40l12 6 12-6" fill="none" stroke="#f36d3d" stroke-width="3" stroke-linecap="round"/>
+</svg>
